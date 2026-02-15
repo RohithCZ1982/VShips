@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexiDesk - Smart Workspace Management | VShips Presentation</title>
+    <meta name="description" content="FlexiDesk: Revolutionary Flex Desk Booking Application for Modern Hybrid Workspaces">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+    
+    <!-- Navigation Controls -->
+    <div class="nav-controls">
+        <button class="nav-btn" id="prevBtn" aria-label="Previous Slide">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 18l-6-6 6-6"/>
+            </svg>
+        </button>
+        <span class="slide-counter" id="slideCounter">1 / 15</span>
+        <button class="nav-btn" id="nextBtn" aria-label="Next Slide">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 18l6-6-6-6"/>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Slide Container -->
+    <div class="slides-container" id="slidesContainer">
+        
+        <!-- Slide 1: Title Slide -->
+        <section class="slide active" data-slide="1">
+            <div class="slide-content title-slide">
+                <div class="title-badge">FlexiDesk</div>
+                <h1 class="main-title">Smart Workspace<br>Management Solution</h1>
+                <p class="subtitle">Revolutionizing Hybrid Work with Intelligent Desk Booking</p>
+                <div class="meeting-info">
+                    <div class="info-item">
+                        <span class="label">Client</span>
+                        <span class="value">VShips, Mumbai</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Date</span>
+                        <span class="value">February 16, 2026</span>
+                    </div>
+                </div>
+                <div class="decorative-elements">
+                    <div class="floating-card card-1"></div>
+                    <div class="floating-card card-2"></div>
+                    <div class="floating-card card-3"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Purpose & Goals -->
+        <section class="slide" data-slide="2">
+            <div class="slide-content">
+                <h2 class="slide-title">Purpose & Strategic Goals</h2>
+                <div class="content-grid two-col">
+                    <div class="feature-card gradient-1">
+                        <div class="icon-wrapper">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                                <polyline points="9 22 9 12 15 12 15 22"/>
+                            </svg>
+                        </div>
+                        <h3>Hybrid Work Management</h3>
+                        <p>Seamlessly manage flexible workspace allocation for modern hybrid teams</p>
+                        <ul class="feature-list">
+                            <li>Remote & In-office coordination</li>
+                            <li>Dynamic team scheduling</li>
+                            <li>Real-time availability</li>
+                        </ul>
+                    </div>
+                    <div class="feature-card gradient-2">
+                        <div class="icon-wrapper">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            </svg>
+                        </div>
+                        <h3>Key Success Metrics</h3>
+                        <ul class="metrics-list">
+                            <li>
+                                <span class="metric-label">Seat Utilization</span>
+                                <span class="metric-value">85-95%</span>
+                            </li>
+                            <li>
+                                <span class="metric-label">Booking Conflicts</span>
+                                <span class="metric-value">< 2%</span>
+                            </li>
+                            <li>
+                                <span class="metric-label">User Satisfaction</span>
+                                <span class="metric-value">90%+</span>
+                            </li>
+                            <li>
+                                <span class="metric-label">Space Optimization</span>
+                                <span class="metric-value">30% Cost Reduction</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Office Structure -->
+        <section class="slide" data-slide="3">
+            <div class="slide-content">
+                <h2 class="slide-title">Office Structure & Capacity</h2>
+                <div class="structure-overview">
+                    <div class="stat-card">
+                        <div class="stat-icon">🏢</div>
+                        <div class="stat-number">Multiple</div>
+                        <div class="stat-label">Office Locations</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📊</div>
+                        <div class="stat-number">Flexible</div>
+                        <div class="stat-label">Floors per Location</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">💺</div>
+                        <div class="stat-number">Scalable</div>
+                        <div class="stat-label">Total Seats</div>
+                    </div>
+                </div>
+                <div class="structure-details">
+                    <div class="detail-card">
+                        <h3>Seat Allocation Model</h3>
+                        <div class="options-grid">
+                            <div class="option-item">
+                                <div class="radio-custom"></div>
+                                <span>Department-Based Allocation</span>
+                            </div>
+                            <div class="option-item">
+                                <div class="radio-custom"></div>
+                                <span>Shared Pool System</span>
+                            </div>
+                            <div class="option-item">
+                                <div class="radio-custom"></div>
+                                <span>Hybrid Model</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <h3>Key Questions</h3>
+                        <ul class="question-list">
+                            <li>How many office locations do you operate?</li>
+                            <li>What's the floor distribution per location?</li>
+                            <li>Current total seat capacity?</li>
+                            <li>Department-specific or shared seating?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: User Roles - Admin -->
+        <section class="slide" data-slide="4">
+            <div class="slide-content">
+                <h2 class="slide-title">User Roles: Administrator</h2>
+                <div class="role-header">
+                    <div class="role-icon admin-icon">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <div class="role-info">
+                        <h3>System Administrator</h3>
+                        <p>Complete control over workspace management</p>
+                    </div>
+                </div>
+                <div class="permissions-grid">
+                    <div class="permission-card">
+                        <div class="permission-icon">🏢</div>
+                        <h4>Location Management</h4>
+                        <ul>
+                            <li>Create/Edit/Delete Locations</li>
+                            <li>Configure Floor Plans</li>
+                            <li>Manage Seat Inventory</li>
+                        </ul>
+                    </div>
+                    <div class="permission-card">
+                        <div class="permission-icon">👥</div>
+                        <h4>User Management</h4>
+                        <ul>
+                            <li>Create Team Leaders</li>
+                            <li>Assign Permissions</li>
+                            <li>Manage Team Hierarchies</li>
+                        </ul>
+                    </div>
+                    <div class="permission-card">
+                        <div class="permission-icon">📅</div>
+                        <h4>Booking Control</h4>
+                        <ul>
+                            <li>Override Any Booking</li>
+                            <li>Block Seats (Maintenance)</li>
+                            <li>Emergency Reallocation</li>
+                        </ul>
+                    </div>
+                    <div class="permission-card">
+                        <div class="permission-icon">📊</div>
+                        <h4>Analytics & Reports</h4>
+                        <ul>
+                            <li>View All Reports</li>
+                            <li>Export Data (Excel/PDF)</li>
+                            <li>Live Occupancy Dashboard</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: User Roles - Team Leader -->
+        <section class="slide" data-slide="5">
+            <div class="slide-content">
+                <h2 class="slide-title">User Roles: Team Leader</h2>
+                <div class="role-header">
+                    <div class="role-icon tl-icon">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <div class="role-info">
+                        <h3>Team Leader</h3>
+                        <p>Manage team bookings and seat allocation</p>
+                    </div>
+                </div>
+                <div class="capabilities-layout">
+                    <div class="capability-section">
+                        <h4>Core Capabilities</h4>
+                        <div class="capability-list">
+                            <div class="capability-item">
+                                <span class="check-icon">✓</span>
+                                <span>Book seats in advance (configurable window)</span>
+                            </div>
+                            <div class="capability-item">
+                                <span class="check-icon">✓</span>
+                                <span>Cancel/Modify bookings</span>
+                            </div>
+                            <div class="capability-item">
+                                <span class="check-icon">✓</span>
+                                <span>Multi-day booking capability</span>
+                            </div>
+                            <div class="capability-item">
+                                <span class="check-icon">✓</span>
+                                <span>Partial team booking</span>
+                            </div>
+                            <div class="capability-item">
+                                <span class="check-icon">✓</span>
+                                <span>Visual seat map access</span>
+                            </div>
+                            <div class="capability-item">
+                                <span class="check-icon">✓</span>
+                                <span>Team size management</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="questions-section">
+                        <h4>Clarification Needed</h4>
+                        <ul class="clarification-list">
+                            <li>How many days in advance can TL book?</li>
+                            <li>Can TL book for entire team or partial?</li>
+                            <li>Should TL see visual floor plan?</li>
+                            <li>Can TL swap seats after booking?</li>
+                            <li>Notification preferences?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: User Roles - Team Member -->
+        <section class="slide" data-slide="6">
+            <div class="slide-content">
+                <h2 class="slide-title">User Roles: Team Member</h2>
+                <div class="role-header">
+                    <div class="role-icon member-icon">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <div class="role-info">
+                        <h3>Team Member</h3>
+                        <p>Individual workspace users</p>
+                    </div>
+                </div>
+                <div class="member-workflow">
+                    <div class="workflow-option">
+                        <h4>Option 1: TL-Managed</h4>
+                        <div class="workflow-steps">
+                            <div class="step">
+                                <span class="step-number">1</span>
+                                <span>Team Leader books seats</span>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">2</span>
+                                <span>Member receives assignment</span>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">3</span>
+                                <span>Member marks attendance</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="workflow-option">
+                        <h4>Option 2: Self-Service</h4>
+                        <div class="workflow-steps">
+                            <div class="step">
+                                <span class="step-number">1</span>
+                                <span>Member books directly</span>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">2</span>
+                                <span>TL approves/monitors</span>
+                            </div>
+                            <div class="step">
+                                <span class="step-number">3</span>
+                                <span>Auto attendance tracking</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="member-features">
+                    <h4>Member Capabilities</h4>
+                    <div class="feature-tags">
+                        <span class="tag">View Assigned Seat</span>
+                        <span class="tag">Seat Swap Requests</span>
+                        <span class="tag">Mark Attendance</span>
+                        <span class="tag">View Floor Map</span>
+                        <span class="tag">Booking History</span>
+                        <span class="tag">Notifications</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Booking Rules -->
+        <section class="slide" data-slide="7">
+            <div class="slide-content">
+                <h2 class="slide-title">Booking Rules & Logic</h2>
+                <div class="rules-grid">
+                    <div class="rule-card">
+                        <div class="rule-header">
+                            <span class="rule-icon">📅</span>
+                            <h3>Booking Window</h3>
+                        </div>
+                        <ul class="rule-list">
+                            <li><strong>Advance Booking:</strong> X days ahead</li>
+                            <li><strong>Frequency:</strong> Daily/Weekly options</li>
+                            <li><strong>Cut-off Time:</strong> Day before by 6 PM</li>
+                            <li><strong>Recurring:</strong> Weekly patterns supported</li>
+                        </ul>
+                    </div>
+                    <div class="rule-card">
+                        <div class="rule-header">
+                            <span class="rule-icon">🔢</span>
+                            <h3>Seat Allocation</h3>
+                        </div>
+                        <ul class="rule-list">
+                            <li><strong>Fixed Allocation:</strong> Per TL quota</li>
+                            <li><strong>Dynamic Pool:</strong> First-come basis</li>
+                            <li><strong>Percentage Model:</strong> % of floor space</li>
+                            <li><strong>Hybrid:</strong> Fixed + flexible pool</li>
+                        </ul>
+                    </div>
+                    <div class="rule-card">
+                        <div class="rule-header">
+                            <span class="rule-icon">⚖️</span>
+                            <h3>Conflict Resolution</h3>
+                        </div>
+                        <ul class="rule-list">
+                            <li><strong>Over-booking:</strong> Waitlist + notification</li>
+                            <li><strong>Double Booking:</strong> Timestamp priority</li>
+                            <li><strong>Last-minute Cancel:</strong> Auto-release to pool</li>
+                            <li><strong>No-show:</strong> Penalty system (optional)</li>
+                        </ul>
+                    </div>
+                    <div class="rule-card">
+                        <div class="rule-header">
+                            <span class="rule-icon">🎯</span>
+                            <h3>Priority Rules</h3>
+                        </div>
+                        <ul class="rule-list">
+                            <li><strong>Frequent Users:</strong> Smart suggestions</li>
+                            <li><strong>Team Proximity:</strong> Nearby seating</li>
+                            <li><strong>Preferences:</strong> Window/equipment</li>
+                            <li><strong>Emergency:</strong> Admin override</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Seating Model -->
+        <section class="slide" data-slide="8">
+            <div class="slide-content">
+                <h2 class="slide-title">Seating Model & Attributes</h2>
+                <div class="seating-types">
+                    <div class="seat-type-card">
+                        <div class="seat-type-icon">🪑</div>
+                        <h3>Fixed Desks</h3>
+                        <p>Permanently assigned workstations</p>
+                        <span class="badge">Traditional</span>
+                    </div>
+                    <div class="seat-type-card active">
+                        <div class="seat-type-icon">💼</div>
+                        <h3>Hot Desks</h3>
+                        <p>Flexible, first-come seating</p>
+                        <span class="badge recommended">Recommended</span>
+                    </div>
+                    <div class="seat-type-card">
+                        <div class="seat-type-icon">🚪</div>
+                        <h3>Cabin Based</h3>
+                        <p>Private office spaces</p>
+                        <span class="badge">Premium</span>
+                    </div>
+                </div>
+                <div class="seat-attributes">
+                    <h3>Seat Attributes & Features</h3>
+                    <div class="attributes-grid">
+                        <div class="attribute-item">
+                            <span class="attr-icon">🪟</span>
+                            <span>Window Seat</span>
+                        </div>
+                        <div class="attribute-item">
+                            <span class="attr-icon">🎧</span>
+                            <span>Quiet Zone</span>
+                        </div>
+                        <div class="attribute-item">
+                            <span class="attr-icon">🖥️</span>
+                            <span>Dual Monitor</span>
+                        </div>
+                        <div class="attribute-item">
+                            <span class="attr-icon">🔌</span>
+                            <span>Extra Power Outlets</span>
+                        </div>
+                        <div class="attribute-item">
+                            <span class="attr-icon">📞</span>
+                            <span>Near Meeting Room</span>
+                        </div>
+                        <div class="attribute-item">
+                            <span class="attr-icon">♿</span>
+                            <span>Accessible</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="visual-features">
+                    <h3>Visual Floor Plan Features</h3>
+                    <div class="feature-highlights">
+                        <div class="highlight">✓ Interactive Floor Map</div>
+                        <div class="highlight">✓ Drag & Drop Assignment</div>
+                        <div class="highlight">✓ Real-time Availability</div>
+                        <div class="highlight">✓ Color-coded Status</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Integrations -->
+        <section class="slide" data-slide="9">
+            <div class="slide-content">
+                <h2 class="slide-title">System Integrations</h2>
+                <div class="integration-grid">
+                    <div class="integration-card">
+                        <div class="integration-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="8.5" cy="7" r="4"/>
+                                <polyline points="17 11 19 13 23 9"/>
+                            </svg>
+                        </div>
+                        <h3>HR System</h3>
+                        <p>Employee data sync</p>
+                        <ul class="integration-features">
+                            <li>Auto user provisioning</li>
+                            <li>Department mapping</li>
+                            <li>Role synchronization</li>
+                        </ul>
+                    </div>
+                    <div class="integration-card">
+                        <div class="integration-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                            </svg>
+                        </div>
+                        <h3>SSO Integration</h3>
+                        <p>Secure authentication</p>
+                        <ul class="integration-features">
+                            <li>Google Workspace</li>
+                            <li>Microsoft 365</li>
+                            <li>Active Directory</li>
+                        </ul>
+                    </div>
+                    <div class="integration-card">
+                        <div class="integration-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <h3>Badge System</h3>
+                        <p>Access control sync</p>
+                        <ul class="integration-features">
+                            <li>Auto attendance tracking</li>
+                            <li>Entry/exit logging</li>
+                            <li>Security integration</li>
+                        </ul>
+                    </div>
+                    <div class="integration-card">
+                        <div class="integration-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                            </svg>
+                        </div>
+                        <h3>Communication</h3>
+                        <p>Team collaboration</p>
+                        <ul class="integration-features">
+                            <li>Slack notifications</li>
+                            <li>Microsoft Teams</li>
+                            <li>Email alerts</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: Notifications -->
+        <section class="slide" data-slide="10">
+            <div class="slide-content">
+                <h2 class="slide-title">Notification System</h2>
+                <div class="notification-channels">
+                    <div class="channel-card">
+                        <div class="channel-icon">📧</div>
+                        <h3>Email</h3>
+                        <p>Detailed notifications</p>
+                    </div>
+                    <div class="channel-card">
+                        <div class="channel-icon">📱</div>
+                        <h3>SMS</h3>
+                        <p>Urgent alerts</p>
+                    </div>
+                    <div class="channel-card">
+                        <div class="channel-icon">💬</div>
+                        <h3>In-App</h3>
+                        <p>Real-time updates</p>
+                    </div>
+                    <div class="channel-card">
+                        <div class="channel-icon">🔔</div>
+                        <h3>Push</h3>
+                        <p>Mobile alerts</p>
+                    </div>
+                </div>
+                <div class="notification-types">
+                    <h3>Notification Types</h3>
+                    <div class="notification-list">
+                        <div class="notif-item">
+                            <span class="notif-badge success">Booking Confirmed</span>
+                            <p>Seat successfully reserved with details</p>
+                        </div>
+                        <div class="notif-item">
+                            <span class="notif-badge warning">Reminder</span>
+                            <p>24-hour advance booking reminder</p>
+                        </div>
+                        <div class="notif-item">
+                            <span class="notif-badge info">Modification</span>
+                            <p>Booking changed or cancelled</p>
+                        </div>
+                        <div class="notif-item">
+                            <span class="notif-badge alert">Overbooking Alert</span>
+                            <p>Admin notification for capacity issues</p>
+                        </div>
+                        <div class="notif-item">
+                            <span class="notif-badge alert">No-show Warning</span>
+                            <p>Attendance tracking alerts</p>
+                        </div>
+                        <div class="notif-item">
+                            <span class="notif-badge info">Waitlist Update</span>
+                            <p>Seat became available</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: Reporting & Analytics -->
+        <section class="slide" data-slide="11">
+            <div class="slide-content">
+                <h2 class="slide-title">Reporting & Analytics Dashboard</h2>
+                <div class="dashboard-preview">
+                    <div class="report-card">
+                        <h3>📊 Utilization Reports</h3>
+                        <ul>
+                            <li>Seat utilization percentage</li>
+                            <li>Team-wise usage patterns</li>
+                            <li>Floor-wise occupancy</li>
+                            <li>Peak hours analysis</li>
+                        </ul>
+                    </div>
+                    <div class="report-card">
+                        <h3>📈 Trend Analysis</h3>
+                        <ul>
+                            <li>Historical data tracking</li>
+                            <li>Month-over-month trends</li>
+                            <li>Seasonal patterns</li>
+                            <li>Predictive analytics</li>
+                        </ul>
+                    </div>
+                    <div class="report-card">
+                        <h3>⚠️ Exception Reports</h3>
+                        <ul>
+                            <li>No-show tracking</li>
+                            <li>Last-minute cancellations</li>
+                            <li>Overbooking incidents</li>
+                            <li>Conflict resolution logs</li>
+                        </ul>
+                    </div>
+                    <div class="report-card">
+                        <h3>📤 Export Options</h3>
+                        <ul>
+                            <li>Excel spreadsheets</li>
+                            <li>PDF reports</li>
+                            <li>CSV data dumps</li>
+                            <li>API access</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="live-dashboard">
+                    <h3>Live Occupancy Dashboard</h3>
+                    <div class="dashboard-features">
+                        <span class="dash-feature">Real-time Floor View</span>
+                        <span class="dash-feature">Current Occupancy %</span>
+                        <span class="dash-feature">Available Seats</span>
+                        <span class="dash-feature">Today's Bookings</span>
+                        <span class="dash-feature">Heat Maps</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: Edge Cases -->
+        <section class="slide" data-slide="12">
+            <div class="slide-content">
+                <h2 class="slide-title">Edge Cases & Contingencies</h2>
+                <div class="edge-cases-grid">
+                    <div class="edge-case-card">
+                        <div class="case-icon">🏖️</div>
+                        <h3>Team Leader on Leave</h3>
+                        <ul>
+                            <li>Delegate authority to backup TL</li>
+                            <li>Auto-assign to senior member</li>
+                            <li>Admin temporary override</li>
+                        </ul>
+                    </div>
+                    <div class="edge-case-card">
+                        <div class="case-icon">🔧</div>
+                        <h3>Capacity Reduction</h3>
+                        <ul>
+                            <li>Maintenance mode for floors</li>
+                            <li>Auto-reallocation algorithm</li>
+                            <li>Priority-based reassignment</li>
+                        </ul>
+                    </div>
+                    <div class="edge-case-card">
+                        <div class="case-icon">🚨</div>
+                        <h3>Emergency Situations</h3>
+                        <ul>
+                            <li>Evacuation protocols</li>
+                            <li>Quick headcount reports</li>
+                            <li>Emergency contact lists</li>
+                        </ul>
+                    </div>
+                    <div class="edge-case-card">
+                        <div class="case-icon">⚡</div>
+                        <h3>Floor Shutdown</h3>
+                        <ul>
+                            <li>Bulk seat blocking</li>
+                            <li>Mass notification system</li>
+                            <li>Quick reassignment wizard</li>
+                        </ul>
+                    </div>
+                    <div class="edge-case-card">
+                        <div class="case-icon">🔄</div>
+                        <h3>System Conflicts</h3>
+                        <ul>
+                            <li>Double booking resolution</li>
+                            <li>Timestamp-based priority</li>
+                            <li>Manual admin intervention</li>
+                        </ul>
+                    </div>
+                    <div class="edge-case-card">
+                        <div class="case-icon">📅</div>
+                        <h3>Holiday Management</h3>
+                        <ul>
+                            <li>Holiday calendar integration</li>
+                            <li>Auto-cancel on holidays</li>
+                            <li>Special event handling</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 13: Security & Performance -->
+        <section class="slide" data-slide="13">
+            <div class="slide-content">
+                <h2 class="slide-title">Security & Performance</h2>
+                <div class="tech-requirements">
+                    <div class="req-section">
+                        <h3>🔐 Security Requirements</h3>
+                        <div class="req-grid">
+                            <div class="req-item">
+                                <strong>Role-Based Access Control (RBAC)</strong>
+                                <p>Granular permissions per user role</p>
+                            </div>
+                            <div class="req-item">
+                                <strong>Audit Logs</strong>
+                                <p>Complete activity tracking & compliance</p>
+                            </div>
+                            <div class="req-item">
+                                <strong>Data Encryption</strong>
+                                <p>At-rest and in-transit encryption</p>
+                            </div>
+                            <div class="req-item">
+                                <strong>Data Retention</strong>
+                                <p>Configurable retention policies</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="req-section">
+                        <h3>🚀 Performance Specifications</h3>
+                        <div class="perf-stats">
+                            <div class="perf-stat">
+                                <div class="perf-label">Expected Users</div>
+                                <div class="perf-value">500-5000+</div>
+                            </div>
+                            <div class="perf-stat">
+                                <div class="perf-label">Concurrent Peak</div>
+                                <div class="perf-value">200-500</div>
+                            </div>
+                            <div class="perf-stat">
+                                <div class="perf-label">Response Time</div>
+                                <div class="perf-value">< 2 seconds</div>
+                            </div>
+                            <div class="perf-stat">
+                                <div class="perf-label">Uptime SLA</div>
+                                <div class="perf-value">99.9%</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="req-section">
+                        <h3>📱 Platform Support</h3>
+                        <div class="platform-grid">
+                            <div class="platform-item">
+                                <span class="platform-icon">💻</span>
+                                <span>Web Application</span>
+                            </div>
+                            <div class="platform-item">
+                                <span class="platform-icon">📱</span>
+                                <span>Mobile Responsive</span>
+                            </div>
+                            <div class="platform-item">
+                                <span class="platform-icon">📲</span>
+                                <span>Native Apps (Optional)</span>
+                            </div>
+                            <div class="platform-item">
+                                <span class="platform-icon">☁️</span>
+                                <span>Cloud-Based</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 14: Future Scope -->
+        <section class="slide" data-slide="14">
+            <div class="slide-content">
+                <h2 class="slide-title">Future Scope & Scalability</h2>
+                <div class="roadmap">
+                    <div class="roadmap-phase">
+                        <div class="phase-header">
+                            <span class="phase-number">Phase 1</span>
+                            <h3>Core Desk Booking</h3>
+                        </div>
+                        <ul class="phase-features">
+                            <li>Basic seat reservation</li>
+                            <li>User role management</li>
+                            <li>Simple reporting</li>
+                        </ul>
+                    </div>
+                    <div class="roadmap-phase">
+                        <div class="phase-header">
+                            <span class="phase-number">Phase 2</span>
+                            <h3>Enhanced Features</h3>
+                        </div>
+                        <ul class="phase-features">
+                            <li>Meeting room booking</li>
+                            <li>Advanced analytics</li>
+                            <li>Mobile apps</li>
+                        </ul>
+                    </div>
+                    <div class="roadmap-phase">
+                        <div class="phase-header">
+                            <span class="phase-number">Phase 3</span>
+                            <h3>Complete Workspace</h3>
+                        </div>
+                        <ul class="phase-features">
+                            <li>Parking space management</li>
+                            <li>Visitor management</li>
+                            <li>Asset tracking</li>
+                        </ul>
+                    </div>
+                    <div class="roadmap-phase">
+                        <div class="phase-header">
+                            <span class="phase-number">Phase 4</span>
+                            <h3>AI & Automation</h3>
+                        </div>
+                        <ul class="phase-features">
+                            <li>Smart seat suggestions</li>
+                            <li>Predictive analytics</li>
+                            <li>Auto-optimization</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="future-features">
+                    <h3>Strategic Extensions</h3>
+                    <div class="extension-cards">
+                        <div class="ext-card">
+                            <span class="ext-icon">🏢</span>
+                            <span>Multi-location Support</span>
+                        </div>
+                        <div class="ext-card">
+                            <span class="ext-icon">🤖</span>
+                            <span>AI-Based Recommendations</span>
+                        </div>
+                        <div class="ext-card">
+                            <span class="ext-icon">🅿️</span>
+                            <span>Parking Integration</span>
+                        </div>
+                        <div class="ext-card">
+                            <span class="ext-icon">👥</span>
+                            <span>Visitor Management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 15: Next Steps -->
+        <section class="slide" data-slide="15">
+            <div class="slide-content closing-slide">
+                <h2 class="slide-title">Next Steps & Timeline</h2>
+                <div class="workflow-confirmation">
+                    <h3>Confirmed Workflow</h3>
+                    <div class="workflow-steps-final">
+                        <div class="workflow-step">
+                            <span class="step-num">1</span>
+                            <div class="step-content">
+                                <strong>Admin Setup</strong>
+                                <p>Define locations, floors, and seat capacity</p>
+                            </div>
+                        </div>
+                        <div class="workflow-arrow">→</div>
+                        <div class="workflow-step">
+                            <span class="step-num">2</span>
+                            <div class="step-content">
+                                <strong>Seat Allocation</strong>
+                                <p>Allocate seats to Team Leaders</p>
+                            </div>
+                        </div>
+                        <div class="workflow-arrow">→</div>
+                        <div class="workflow-step">
+                            <span class="step-num">3</span>
+                            <div class="step-content">
+                                <strong>Daily Booking</strong>
+                                <p>TL books seats for team members</p>
+                            </div>
+                        </div>
+                        <div class="workflow-arrow">→</div>
+                        <div class="workflow-step">
+                            <span class="step-num">4</span>
+                            <div class="step-content">
+                                <strong>Assignment</strong>
+                                <p>Members receive seat assignments</p>
+                            </div>
+                        </div>
+                        <div class="workflow-arrow">→</div>
+                        <div class="workflow-step">
+                            <span class="step-num">5</span>
+                            <div class="step-content">
+                                <strong>Monitoring</strong>
+                                <p>Admin tracks utilization & analytics</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="action-items">
+                    <h3>Action Items</h3>
+                    <div class="action-grid">
+                        <div class="action-card">
+                            <div class="action-number">1</div>
+                            <div class="action-text">
+                                <strong>Requirements Finalization</strong>
+                                <p>Confirm all specifications within 3 days</p>
+                            </div>
+                        </div>
+                        <div class="action-card">
+                            <div class="action-number">2</div>
+                            <div class="action-text">
+                                <strong>Technical Architecture</strong>
+                                <p>Design system architecture & tech stack</p>
+                            </div>
+                        </div>
+                        <div class="action-card">
+                            <div class="action-number">3</div>
+                            <div class="action-text">
+                                <strong>Prototype Development</strong>
+                                <p>Build MVP within 4-6 weeks</p>
+                            </div>
+                        </div>
+                        <div class="action-card">
+                            <div class="action-number">4</div>
+                            <div class="action-text">
+                                <strong>Pilot Testing</strong>
+                                <p>Test with select team for 2 weeks</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="closing-cta">
+                    <h2>Let's Build the Future of Workspace Management</h2>
+                    <p>Thank you for your time. We're excited to partner with VShips!</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-label">Questions?</span>
+                            <span class="contact-value">Let's discuss</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
