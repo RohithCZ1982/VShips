@@ -158,9 +158,16 @@ window.addEventListener('beforeunload', () => {
 
 // Restore slide position on load
 window.addEventListener('load', () => {
-    const savedSlide = localStorage.getItem('flexidesk-current-slide');
-    if (savedSlide) {
-        goToSlide(parseInt(savedSlide));
+    const urlParams = new URLSearchParams(window.location.search);
+    const slideParam = urlParams.get('slide');
+    
+    if (slideParam) {
+        goToSlide(parseInt(slideParam));
+    } else {
+        const savedSlide = localStorage.getItem('flexidesk-current-slide');
+        if (savedSlide) {
+            goToSlide(parseInt(savedSlide));
+        }
     }
 });
 
